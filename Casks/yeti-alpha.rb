@@ -4,7 +4,7 @@ cask "yeti-alpha" do
   depends_on arch: :arm64
   depends_on macos: :monterey
 
-  version "0.13.1-alpha.20261123.163.1"
+  version "0.13.1-alpha.20261129.171.1"
 
   on_macos do
     app "Yeti Alpha.app"
@@ -12,7 +12,7 @@ cask "yeti-alpha" do
 
   on_macos do
     on_arm do
-      sha256 "9f9fc13acd2c73532d87d541d495238ac7515dafc54ca4a4ce1701c0adbb4ef3"
+      sha256 "99e9325ca8934f521f05bd06d45a5c93df76bdb8814299357800a9e0accbfa19"
       url "https://yeti-releases.s3.eu-west-1.amazonaws.com/alpha/v#{version}/Yeti-Alpha_#{version}_aarch64.dmg"
     end
   end
